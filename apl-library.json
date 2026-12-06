@@ -1,0 +1,20 @@
+{
+  "name": "vunit_hdl",
+  "package": "vunit_hdl",
+  "version": "1.0.0",
+  "title": "مكتبة vunit_hdl — مكتبة tests للغة APL للغة APL",
+  "description": "مكتبة tests للغة APL. كلمات عربية للغة APL تلف حزمة tests.",
+  "entry": "vunit_hdl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vunit_hdl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vunit_hdl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vunit_hdl"
+}
